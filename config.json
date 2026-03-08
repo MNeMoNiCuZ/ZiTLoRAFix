@@ -1,0 +1,18 @@
+{
+  "input_dir":   "input",
+  "list_file":   "list.txt",
+  "output_dir":  "output",
+  "verbose_keys": false,
+
+  "mute": {
+    "enabled": true,
+    "prefix":  "",
+    "suffix":  "_mute"
+  },
+
+  "prune": {
+    "enabled": false,
+    "prefix":  "",
+    "suffix":  "_prune"
+  }
+}
