@@ -13,8 +13,38 @@ These keys cause errors in some loaders. The script can **mute** them (zero out 
 
 ## Requirements
 
+- Python 3.12.3 (tested)
+- PyTorch (manual install required — see below)
+- `safetensors`
+
+### 1. Create the virtual environment
+
+Run the included helper script and follow the prompts:
+
 ```
-pip install safetensors torch
+venv_create.bat
+```
+
+It will let you pick your Python version, create a `venv/`, optionally upgrade pip, and install from `requirements.txt`.
+
+### 2. Install PyTorch manually
+
+PyTorch is not included in `requirements.txt` because the right build depends on your CUDA version. Install it manually into the venv before running the script.
+
+Tested with:
+
+```
+torch             2.10.0+cu130
+torchaudio        2.10.0+cu130
+torchvision       0.25.0+cu130
+```
+
+Visit [https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/) to get the correct install command for your system and CUDA version.
+
+### 3. Install remaining dependencies
+
+```
+pip install -r requirements.txt
 ```
 
 ---
@@ -23,7 +53,7 @@ pip install safetensors torch
 
 1. Drop your `.safetensors` files into the `input/` folder (or list paths in `list.txt`)
 2. Edit `config.json` to choose which mode(s) to run and set your prefix/suffix
-3. Run:
+3. Activate the venv (use the generated `venv_activate.bat` on Windows) and run:
 
 ```bash
 python convert.py
