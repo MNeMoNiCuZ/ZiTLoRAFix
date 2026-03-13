@@ -9,6 +9,12 @@ diffusion_model.layers.*.attention.*.lora_B.weight
 
 These keys cause errors in some loaders. The script can **mute** them (zero out the weights) or **prune** them (remove the keys entirely), and can do both in a single run producing separate output files.
 
+
+## Example / Comparison
+![ZiTLoRAFix_comparison](https://github.com/user-attachments/assets/0b9c10ce-333c-414e-953f-e5e6ea6a1ab7)
+
+The unmodified version often produces undesirable results.
+
 ---
 
 ## Requirements
